@@ -22,4 +22,8 @@ export default {
 		access_expires_in: process.env.JWT_ACCESS_EXPIRES_IN!,
 		refresh_expires_in: process.env.JWT_REFRESH_EXPIRES_IN!,
 	},
+
+	google: {
+		client_id: process.env.GOOGLE_CLIENT_ID!,
+	},
 };
